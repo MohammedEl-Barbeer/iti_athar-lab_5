@@ -15,6 +15,12 @@ A web-based Generative AI career orientation assistant built for Computer Scienc
 
 ## Project Demo
 
-A quick walkthrough demonstrating student profile evaluation, peer-pressure separation, RAG retrieval, and out-of-scope handling:
 
-https://github.com/MohammedEl-Barbeer/iti_athar-lab_5/raw/main/docs/demo.mp4
+
+https://github.com/user-attachments/assets/6cb65a38-7343-4f22-9839-2370ea3cd1bc
+
+
+
+
+
+
